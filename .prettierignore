@@ -1,0 +1,25 @@
+# Ignore dependencies
+node_modules/
+renderer/node_modules/
+
+# Ignore package locks
+package-lock.json
+renderer/package-lock.json
+
+# Ignore build outputs / artifacts
+dist/
+renderer/dist/
+lhci_reports/
+seo_project/results.json
+renderer/src/assets/loading_results.json
+
+# Ignore environment files
+.env
+renderer/.env
+
+# Ignore python project files
+seo_project/
+old_python.txt
+
+# Ignore component metadata
+renderer/components.json
